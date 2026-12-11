@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-192456-0A9F-MinimumTwoQubitSeparableJointNumericalRangeAreaRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every pair $(A,B)$ of Hermitian observables on $\\mathbb C^2\\otimes\\mathbb C^2$ with $\\operatorname{area}(L(A,B))>0$, is it true that\n$$\n\\frac{\\operatorname{area}(L_{\\mathrm{Sep}}(A,B))}{\\operatorname{area}(L(A,B))}\n\\ge \\frac14,\n$$\nwith equality for at least one such pair?",
+          "title": "Minimum separable joint numerical range area ratio for two observables on two qubits",
+          "value": "Determines the smallest fraction of the planar expectation region reachable by separable states in two independent measurements on two qubits."
+        },
+        "zh": {
+          "statement": "对 $\\mathbb C^2\\otimes\\mathbb C^2$ 上任意一对满足 $\\operatorname{area}(L(A,B))>0$ 的厄米观测量 $(A,B)$，是否都有\n$$\n\\frac{\\operatorname{area}(L_{\\mathrm{Sep}}(A,B))}{\\operatorname{area}(L(A,B))}\n\\ge \\frac14,\n$$\n且至少有一对这样的观测量取等号？",
+          "title": "两个双量子比特观测量的可分联合数值域最小面积比",
+          "value": "确定对双量子比特系统进行两个独立测量时，可分态可达的期望值区域占整个平面期望值区域的最小面积比例。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Timo Simnacher",
+          "Jakub Czartowski",
+          "Konrad Szymański",
+          "Karol Życzkowski"
+        ],
+        "locator": "Section Two, subsection C, page six of the first arXiv version, the last sentence of the paragraph summarizing the bounds in Table One.",
+        "path": "README.md",
+        "prior_credit": "The authors proved a lower bound of one ninth in Theorem Five and gave a pair attaining one quarter in Figure Two and Appendix E.",
+        "revision": "b838c4ade77530437959fd511b89c48ef5636dab",
+        "sha256": "8a06f3ad9441c3bee1a804748654831beb93a22ef104ab3245563174fa21016b"
+      },
+      "state": "preparing",
+      "target_digest": "25edb0581e8af18a2e7d7c50e25eac979ad608a08bac9c92c32375d33e3b447b"
+    }
+  }
 }
