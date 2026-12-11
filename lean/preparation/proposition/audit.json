@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The matrix domain allows scalar shifts and arbitrary Hermitian entries. A scalar or dependent pair contributes only if its ordinary area meets the same eligibility predicate.",
+      "clause": "observables",
+      "conclusion": "Every eligible Hermitian pair contributes its separable-to-ordinary area ratio to the minimum.",
+      "definitions": "The index type pairs two local two-element bases. A complex matrix on that product index represents an operator on two qubits.",
+      "dependencies": "The correspondence uses the computational tensor basis and the standard matrix definition of Hermiticity in Mathlib.",
+      "hypotheses": "Hermiticity is required for both operators. Positive ordinary area is the separate independence condition on the pair.",
+      "nonvacuity": "The two embedded Pauli observables in Figure Two are Hermitian matrices on the stated two-qubit space and have positive ordinary area.",
+      "quantifiers": "The ratio set ranges over every ordered pair of Hermitian observables, and the lower-bound condition ranges over every ratio in that set.",
+      "scope_and_credit": "Definition One allows general Hermitian operators, and the authors specialize to two qubits and two measurements for the Table One conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Positive semidefiniteness includes singular states, so pure states and other boundary states remain in the image.",
+      "clause": "density-matrices",
+      "conclusion": "The state predicates supply exactly the local and global state sets used in the paper’s separability and range definitions.",
+      "definitions": "Local and bipartite density matrices use positive semidefiniteness together with trace equal to one on their respective index types.",
+      "dependencies": "The density conditions are the standard predicates for positive semidefiniteness and matrix trace imported from Mathlib.",
+      "hypotheses": "Trace one fixes normalization, and positive semidefiniteness gives the usual state condition for complex Hermitian matrices.",
+      "nonvacuity": "The maximally mixed state on two qubits and each normalized pure product projector meet the density-matrix predicate.",
+      "quantifiers": "The ordinary range image uses every bipartite density matrix, and each factor in a separable decomposition is a local density matrix.",
+      "scope_and_credit": "Equation One refers to the local quantum states, and Definition One uses all quantum states for the ordinary numerical range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero weights and one-term decompositions are allowed. A list of length zero has sum zero and cannot meet the required normalization.",
+      "clause": "separability",
+      "conclusion": "The resulting state subset is exactly the set of bipartite density matrices admitting the paper’s finite separable decomposition.",
+      "definitions": "The two local entries are multiplied at the two coordinates of the product index. This entry formula is the Kronecker product in the computational basis.",
+      "dependencies": "The formula uses finite index types and finite sums with real weights coerced to complex matrix coefficients.",
+      "hypotheses": "Each weight is real and nonnegative, their sum is one, and both factors in each summand satisfy the local density predicate.",
+      "nonvacuity": "A tensor product of two local density matrices belongs to the set using one term of weight one.",
+      "quantifiers": "There is a finite list of weights and pairs of local density matrices, with the inequalities checked for every term and the equality checked for every matrix entry.",
+      "scope_and_credit": "This is the authors’ Equation One on page one, applied to local dimension two on each side.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The image includes all allowed density matrices, including mixed states and pure states that realize boundary points.",
+      "clause": "joint-expectations",
+      "conclusion": "Taking traces over all states or over separable states gives the corresponding joint numerical range in the real plane.",
+      "definitions": "The image sends a state to the real parts of the traces of its products with the first and second observables, in that order.",
+      "dependencies": "The identification uses matrix multiplication, trace cyclicity, complex conjugation and the product of two real coordinate spaces.",
+      "hypotheses": "The state and the observable are Hermitian. Complex conjugation of the product trace reverses the order, and cyclicity makes that trace real.",
+      "nonvacuity": "Every product density matrix gives a point in the separable range and therefore also a point in the ordinary range.",
+      "quantifiers": "For a fixed pair, a point belongs to each range when a single state in the appropriate state set realizes both coordinates.",
+      "scope_and_credit": "Definition One and Equation Two on page two give this same joint image for an arbitrary number of observables. Here the number is two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A dependent pair has image in a line or point and has zero planar area. A scalar identity shift only translates both ranges.",
+      "clause": "area-and-independence",
+      "conclusion": "Nonzero area in the nonnegative measure type is positive area, selecting the independent pairs used in the source minimum.",
+      "definitions": "Mathlib volume on the product of the two real lines is planar Lebesgue measure. The ordinary image of the compact state set is bounded and has finite area.",
+      "dependencies": "Positive area uses the rank of the expectation map on the trace-zero Hermitian directions and the product Lebesgue measure on the real plane.",
+      "hypotheses": "The density matrices have interior in the trace-one Hermitian affine space. The two linear expectation coordinates are independent there exactly when their scalar-centered observables are independent, making their image have positive area.",
+      "nonvacuity": "The ordinary range for the pair in Figure Two is a disk of radius one, with positive finite area.",
+      "quantifiers": "The ordinary area is checked for each pair before its ratio can belong to the set of admissible values.",
+      "scope_and_credit": "Definition Two and Proposition Three on page three justify the independence condition. The frozen target uses the two-dimensional volume for the independent case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at the lower bound is included. Zero denominator pairs are excluded, and finite positive denominators give the ordinary real quotient in the nonnegative measure type.",
+      "clause": "universal-lower-bound",
+      "conclusion": "The lower-bound component compares one quarter to each realized ratio, yielding the greater-than-or-equal direction for the ratios.",
+      "definitions": "The ratio has separable area in the numerator and ordinary area in the denominator. Both areas are finite because the ranges are bounded, and the latter area is positive.",
+      "dependencies": "This correspondence uses the lower-bound projection of IsLeast and the membership definition of the ratio set.",
+      "hypotheses": "The comparison applies to all Hermitian pairs with positive ordinary area on two qubits, with no product condition imposed by the source.",
+      "nonvacuity": "The explicit Figure Two example realizes the bound proposed by the authors, giving a member of the ratio set at one quarter.",
+      "quantifiers": "The lower-bound part of IsLeast applies to every member of the ratio set. Each admissible pair supplies the corresponding member.",
+      "scope_and_credit": "The authors conjecture this sharp lower bound after Table One on page six. Their Theorem Five proves the weaker uniform lower bound of one ninth.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness has strictly positive ordinary area, so its equality is a genuine area ratio with a finite positive denominator.",
+      "clause": "attainment",
+      "conclusion": "The value is an attained minimum when both membership and the lower-bound condition hold.",
+      "definitions": "Membership of one quarter requires two Hermitian matrices with a positive ordinary area and quotient equal to that value.",
+      "dependencies": "Figure Two and Appendix E through Equation E Eight provide the witness. This component corresponds to the membership projection of IsLeast.",
+      "hypotheses": "The witnessing pair satisfies the same admissibility condition as in the universal lower-bound clause.",
+      "nonvacuity": "The paper embeds Pauli X and Pauli Y in the middle two basis vectors. The ordinary disk has area pi and the separable disk has area one quarter of pi.",
+      "quantifiers": "The membership part of IsLeast requires the existence of a pair realizing exactly one quarter.",
+      "scope_and_credit": "The attainment is proved by the four paper authors on pages five, thirteen and fourteen. The Table One conjecture asks whether this attained value is the unrestricted minimum.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "485854f82c25d101734bab8fe51210bb1661862a04112d0ddbc92985417eee97",
+  "repository": "lean4human/L4H-20261211-192456-0A9F-MinimumTwoQubitSeparableJointNumericalRangeAreaRatio",
+  "reviewer_operation": "site-review-Iw5UIRJ3RHqTHXxnIRRNuQsAeZneAoLMUr9nCGw-KfA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the four authors’ 2021 arXiv first version at Equation One, Definitions One and Two, Proposition Three, Theorem Five, Figure Two, Table One and Appendix E. The frozen manuscript and target include the same state and observable domains, separability, shared-state expectation coordinates, planar measure, positive denominator, universal lower bound and attainment. The Table One sentence independently conjectures sharpness for two measurements. The one-dimensional conjecture and the locally traceless product restriction have different domains.",
+  "source_digest": "8a06f3ad9441c3bee1a804748654831beb93a22ef104ab3245563174fa21016b",
+  "target_id": "proposition"
+}
