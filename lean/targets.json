@@ -24,6 +24,30 @@
           "value": "确定对双量子比特系统进行两个独立测量时，可分态可达的期望值区域占整个平面期望值区域的最小面积比例。"
         }
       },
+      "review": {
+        "boundary_cases": "Pairs that become dependent after removing scalar identities have a range contained in a line or point. The source considers the independent two-measurement minimum, so the planar formulation excludes such zero-area denominators. Product states and zero convex weights are allowed.",
+        "correspondence": {
+          "conclusion": "One quarter must be a lower bound for all eligible ratios and must be the ratio of an eligible pair. Being a least element enforces both conditions.",
+          "correspondence": "The finite matrix indices encode the tensor factors, the trace real parts equal the Hermitian expectations, and product Lebesgue measure gives the paper’s Euclidean area. The order on the finite nonnegative ratios preserves their comparison.",
+          "definitions": "Equation One defines separability by finite convex combinations of product states. Definition One supplies the simultaneous expectation-value images, and Definition Two minimizes the ratio of their Euclidean volumes.",
+          "hypotheses": "Both observables are Hermitian on the tensor product of two complex two-dimensional spaces. Positive ordinary area selects precisely the pairs that are real-linearly independent after their scalar identity parts are removed.",
+          "reviewer": "site-review-Iw5UIRJ3RHqTHXxnIRRNuQsAeZneAoLMUr9nCGw-KfA",
+          "scope": "This is the separate unnumbered two-measurement conjecture. Conjecture Eight concerns one measurement, and Theorem Nine concerns only pairs of locally traceless product observables.",
+          "source_statement": "The closing sentence after Table One in Section Two, subsection C, conjectures tightness for one and two measurements. Its two-measurement component states that the general minimum for two qubits is one quarter."
+        },
+        "dependencies": "The target imports Mathlib for matrices, finite sums, real coordinates, Lebesgue measure and least elements. The paper supplies the definitions and a witness. The universal lower bound of one quarter remains the proof obligation.",
+        "domains": "States and observables are complex matrices indexed by the two local two-element bases. Weights and expectation coordinates are real, and the area ratio is finite and nonnegative for an eligible pair.",
+        "evidence": {
+          "audit_sha256": "d9f5a822799a0a9f3de9217e05de674aa55a16a234f96828c8e4685975831b71",
+          "owner_pull_request": 1,
+          "proposal_sha256": "485854f82c25d101734bab8fe51210bb1661862a04112d0ddbc92985417eee97"
+        },
+        "nonvacuity": "The embedded Pauli pair in Figure Two and Appendix E has ordinary area pi and separable area one quarter of pi, supplying an eligible pair and the asserted attainment.",
+        "preparer": "site-publication-b838c4ade77530437959fd511b89c48ef5636dab",
+        "reviewer": "site-review-Iw5UIRJ3RHqTHXxnIRRNuQsAeZneAoLMUr9nCGw-KfA",
+        "source_sha256": "8a06f3ad9441c3bee1a804748654831beb93a22ef104ab3245563174fa21016b",
+        "target_digest": "25edb0581e8af18a2e7d7c50e25eac979ad608a08bac9c92c32375d33e3b447b"
+      },
       "source": {
         "authors": [
           "Timo Simnacher",
@@ -37,7 +61,7 @@
         "revision": "b838c4ade77530437959fd511b89c48ef5636dab",
         "sha256": "8a06f3ad9441c3bee1a804748654831beb93a22ef104ab3245563174fa21016b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "25edb0581e8af18a2e7d7c50e25eac979ad608a08bac9c92c32375d33e3b447b"
     }
   }
